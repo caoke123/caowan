@@ -20,6 +20,35 @@
     height: unset !important;
 }
 
+/* 约束 trending-item 的 swiper-slide 高度 */
+.trending-block .list-trending {
+    width: 100%;
+    overflow: hidden;
+}
+
+.trending-block .list-trending .swiper-slide {
+    height: auto !important;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    /* 防止flex伸展 */
+    min-height: 0;
+    flex: 0 0 auto !important;
+}
+
+.trending-block .swiper-slide .trending-item {
+    width: 100%;
+    /* 确保trending-item在slide内有合适的最大宽度 */
+    max-width: 280px;
+}
+
+/* 约束 swiper-wrapper 的最大高度 */
+.trending-block .list-trending .swiper-wrapper {
+    align-items: center;
+}
+
 .slider-main .swiper-pagination-fraction,
 .slider-main .swiper-pagination-custom,
 .slider-main .swiper-horizontal>.swiper-pagination-bullets,

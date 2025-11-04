@@ -51,11 +51,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full bg-surface1 border-surface2 border-2 overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-watch1.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='outerwear'
+                                            width={300}
+                                            height={300}
+                                            alt='Smart watch'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -68,11 +71,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full bg-surface1 border-surface2 border-2 overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-watch2.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='swimwear'
+                                            width={300}
+                                            height={300}
+                                            alt='Luxury'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -85,11 +91,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full bg-surface1 border-surface2 border-2 overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-watch3.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='clothes'
+                                            width={300}
+                                            height={300}
+                                            alt='Classic'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -102,11 +111,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full bg-surface1 border-surface2 border-2 overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-watch4.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='sets'
+                                            width={300}
+                                            height={300}
+                                            alt='Fitness'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -119,11 +131,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full bg-surface1 border-surface2 border-2 overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-watch5.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='accessories'
+                                            width={300}
+                                            height={300}
+                                            alt='Apple watch'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -136,11 +151,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full bg-surface1 border-surface2 border-2 overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-watch3.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='lingerie'
+                                            width={300}
+                                            height={300}
+                                            alt='Sport'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">

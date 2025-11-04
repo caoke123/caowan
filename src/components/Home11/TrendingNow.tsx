@@ -2,7 +2,6 @@
 
 import React from 'react'
 import Link from 'next/link'
-import Image from 'next/image'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Navigation } from 'swiper/modules';
 import 'swiper/css/bundle';
@@ -47,17 +46,16 @@ const TrendingNow = () => {
                                 },
                             }}
                             className='h-full'
+                            style={{ display: 'flex', alignItems: 'stretch' }}
                         >
-                            <SwiperSlide>
+                            <SwiperSlide style={{ maxWidth: '100%', overflow: 'hidden' }}>
                                 <div className="trending-item block relative cursor-pointer" onClick={() => handleTypeClick('t-shirt')}>
                                     <div className="bg-img rounded-full overflow-hidden">
-                                        <Image
-                                            src={'/images/avatar/art toys1.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='outerwear'
-                                            priority={true}
-                                            className='w-full'
+                                        <img
+                                            src='/images/avatar/art toys1.png'
+                                            alt='Art Toys'
+                                            loading='eager'
+                                            style={{ width: '100%', height: 'auto', display: 'block' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -66,16 +64,14 @@ const TrendingNow = () => {
                                     </div>
                                 </div>
                             </SwiperSlide>
-                            <SwiperSlide>
+                            <SwiperSlide style={{ maxWidth: '100%', overflow: 'hidden' }}>
                                 <div className="trending-item block relative cursor-pointer" onClick={() => handleTypeClick('sweater')}>
                                     <div className="bg-img rounded-full overflow-hidden">
-                                        <Image
-                                            src={'/images/avatar/charm.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='swimwear'
-                                            priority={true}
-                                            className='w-full'
+                                        <img
+                                            src='/images/avatar/charm.png'
+                                            alt='Charms'
+                                            loading='eager'
+                                            style={{ width: '100%', height: 'auto', display: 'block' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -84,16 +80,14 @@ const TrendingNow = () => {
                                     </div>
                                 </div>
                             </SwiperSlide>
-                            <SwiperSlide>
+                            <SwiperSlide style={{ maxWidth: '100%', overflow: 'hidden' }}>
                                 <div className="trending-item block relative cursor-pointer" onClick={() => handleTypeClick('top')}>
                                     <div className="bg-img rounded-full overflow-hidden">
-                                        <Image
-                                            src={'/images/avatar/art toys.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='clothes'
-                                            priority={true}
-                                            className='w-full'
+                                        <img
+                                            src='/images/avatar/art toys.png'
+                                            alt='Art Toys Top'
+                                            loading='eager'
+                                            style={{ width: '100%', height: 'auto', display: 'block' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -102,16 +96,14 @@ const TrendingNow = () => {
                                     </div>
                                 </div>
                             </SwiperSlide>
-                            <SwiperSlide>
+                            <SwiperSlide style={{ maxWidth: '100%', overflow: 'hidden' }}>
                                 <div className="trending-item block relative cursor-pointer" onClick={() => handleTypeClick('dress')}>
                                     <div className="bg-img rounded-full overflow-hidden">
-                                        <Image
-                                            src={'/images/avatar/seatbelt.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='sets'
-                                            priority={true}
-                                            className='w-full'
+                                        <img
+                                            src='/images/avatar/seatbelt.png'
+                                            alt='Seatbelt Covers'
+                                            loading='eager'
+                                            style={{ width: '100%', height: 'auto', display: 'block' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -120,16 +112,14 @@ const TrendingNow = () => {
                                     </div>
                                 </div>
                             </SwiperSlide>
-                            <SwiperSlide>
+                            <SwiperSlide style={{ maxWidth: '100%', overflow: 'hidden' }}>
                                 <div className="trending-item block relative cursor-pointer" onClick={() => handleTypeClick('swimwear')}>
                                     <div className="bg-img rounded-full overflow-hidden">
-                                        <Image
-                                            src={'/images/avatar/handle covers.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='accessories'
-                                            priority={true}
-                                            className='w-full'
+                                        <img
+                                            src='/images/avatar/handle covers.png'
+                                            alt='Grab Handle Covers'
+                                            loading='eager'
+                                            style={{ width: '100%', height: 'auto', display: 'block' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">

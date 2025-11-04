@@ -52,11 +52,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-organic1.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='outerwear'
+                                            width={300}
+                                            height={300}
+                                            alt='Vegetables'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -70,11 +73,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-organic2.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='swimwear'
+                                            width={300}
+                                            height={300}
+                                            alt='Fish'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -88,10 +94,12 @@ const Category = () => {
                                     <div className="bg-img rounded-full overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-organic3.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='clothes'
+                                            width={300}
+                                            height={300}
+                                            alt='Fruits'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
                                         />
                                     </div>
@@ -106,11 +114,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-organic4.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='sets'
+                                            width={300}
+                                            height={300}
+                                            alt='Meats'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -124,11 +135,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-organic5.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='accessories'
+                                            width={300}
+                                            height={300}
+                                            alt='Cabbage'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -142,11 +156,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-organic6.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='lingerie'
+                                            width={300}
+                                            height={300}
+                                            alt='Drinks'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -160,11 +177,14 @@ const Category = () => {
                                     <div className="bg-img rounded-full overflow-hidden">
                                         <Image
                                             src={'/images/collection/category-organic3.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='lingerie'
+                                            width={300}
+                                            height={300}
+                                            alt='Fruits'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">

@@ -53,11 +53,14 @@ const Collection = () => {
                                     <div className="bg-img rounded-[32px] overflow-hidden">
                                         <Image
                                             src={'/images/collection/food.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='outerwear'
+                                            width={300}
+                                            height={300}
+                                            alt='Food'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -70,11 +73,14 @@ const Collection = () => {
                                     <div className="bg-img rounded-[32px] overflow-hidden">
                                         <Image
                                             src={'/images/collection/outfit.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='swimwear'
+                                            width={300}
+                                            height={300}
+                                            alt='Outfits'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -87,11 +93,14 @@ const Collection = () => {
                                     <div className="bg-img rounded-[32px] overflow-hidden">
                                         <Image
                                             src={'/images/collection/bed.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='clothes'
+                                            width={300}
+                                            height={300}
+                                            alt='Beds'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -104,11 +113,14 @@ const Collection = () => {
                                     <div className="bg-img rounded-[32px] overflow-hidden">
                                         <Image
                                             src={'/images/collection/toys.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='sets'
+                                            width={300}
+                                            height={300}
+                                            alt='Toys'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -121,11 +133,14 @@ const Collection = () => {
                                     <div className="bg-img rounded-[32px] overflow-hidden">
                                         <Image
                                             src={'/images/collection/supplements.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='accessories'
+                                            width={300}
+                                            height={300}
+                                            alt='Supplements'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -138,11 +153,14 @@ const Collection = () => {
                                     <div className="bg-img rounded-[32px] overflow-hidden">
                                         <Image
                                             src={'/images/collection/pharmacy.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='lingerie'
+                                            width={300}
+                                            height={300}
+                                            alt='Pharmacy'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">
@@ -155,11 +173,14 @@ const Collection = () => {
                                     <div className="bg-img rounded-[32px] overflow-hidden">
                                         <Image
                                             src={'/images/collection/ring.png'}
-                                            width={1000}
-                                            height={1000}
-                                            alt='lingerie'
+                                            width={300}
+                                            height={300}
+                                            alt='Ring'
                                             priority={true}
+                                            placeholder="blur"
+                                            blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23e5e5e5' width='300' height='300'/%3E%3C/svg%3E"
                                             className='w-full'
+                                            style={{ width: '100%', height: 'auto' }}
                                         />
                                     </div>
                                     <div className="trending-name text-center mt-5 duration-500">

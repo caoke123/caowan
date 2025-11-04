@@ -27,8 +27,36 @@
 
 .trending-block {
     .trending-item {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        max-width: 100%;
+
+        .bg-img {
+            width: 100%;
+            /* 使用相对容器宽度而不是固定数值 */
+            aspect-ratio: 1;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f0f0f0;
+            flex-shrink: 0;
+            position: relative;
+        }
+
         .bg-img img {
+            width: 100% !important;
+            height: 100% !important;
+            max-width: none !important;
+            object-fit: cover;
             transition: all ease 0.5s;
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
         }
 
         &:hover {
