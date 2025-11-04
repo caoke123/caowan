@@ -6,7 +6,7 @@ import { ProductType } from '@/type/ProductType'
 
 interface Props {
     data: Array<BlogType>;
-    productData: Array<ProductType>;
+    productData: Array<any>;
     start: number;
     limit: number;
     productStart?: number;

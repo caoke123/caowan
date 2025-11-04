@@ -4,8 +4,9 @@ import Link from 'next/link'
 import TopNavOne from '@/components/Header/TopNav/TopNavOne'
 import MenuEleven from '@/components/Header/Menu/MenuEleven'
 import { useModalCartContext } from '@/context/ModalCartContext'
+import * as Icon from "@phosphor-icons/react/dist/ssr";
+import { useCart } from '@/context/CartContext'
 
-// ... existing code ...
 const Checkout = () => {
     const { cartState } = useCart();
     let [totalCart, setTotalCart] = useState<number>(0)
